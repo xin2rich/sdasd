@@ -1,0 +1,17 @@
+{
+  "id": "id-1787060263420-voi64m4me",
+  "name": "My Project",
+  "files": [
+    {
+      "id": "id-1787060263422-dulgo5ign",
+      "name": "index.html",
+      "type": "file",
+      "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Document</title>\n</head>\n<body>\n    <h1>Welcome to HCODX</h1>\n    <p>Start editing your HTML, CSS, and JavaScript here!</p>\n</body>\n</html>",
+      "language": "html",
+      "createdAt": "2026-08-18T13:37:43.422Z",
+      "updatedAt": "2026-08-18T13:37:43.422Z"
+    }
+  ],
+  "folders": [],
+  "updatedAt": "2026-08-18T13:37:43.425Z"
+}
